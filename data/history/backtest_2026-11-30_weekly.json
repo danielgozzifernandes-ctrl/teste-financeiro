@@ -1,0 +1,196 @@
+{
+  "status": "success",
+  "backtest_date": "2026-11-30",
+  "recommendation_date": "2026-11-23",
+  "mode": "weekly",
+  "period_days": 7,
+  "portfolio_return": 0.049209292697610874,
+  "portfolio_return_pct": 4.9209,
+  "benchmark_returns": {
+    "ibovespa": 0.08223599999999999,
+    "cdi": 0.003051,
+    "selic": 0.003051
+  },
+  "alpha_vs_ibov": -0.03302680686302795,
+  "alpha_vs_cdi": 0.04615814094512416,
+  "alpha_vs_ibov_pp": -3.3027,
+  "alpha_vs_cdi_pp": 4.6158,
+  "holdings": [
+    {
+      "ticker": "PETR4",
+      "entry_price": 41.3,
+      "current_price": 41.83,
+      "return": 0.012833,
+      "return_pct": 1.2833,
+      "weight": 0.24971,
+      "included": true,
+      "dividends": 0.0,
+      "jcp": 0.0,
+      "dividend_source": "b3"
+    },
+    {
+      "ticker": "UGPA3",
+      "entry_price": 31.57,
+      "current_price": 32.68,
+      "return": 0.066836,
+      "return_pct": 6.6836,
+      "weight": 0.251554,
+      "included": true,
+      "dividends": 1.0,
+      "jcp": 0.0,
+      "dividend_source": "b3"
+    },
+    {
+      "ticker": "USIM5",
+      "entry_price": 5.05,
+      "current_price": 5.21,
+      "return": 0.031683,
+      "return_pct": 3.1683,
+      "weight": 0.141455,
+      "included": true
+    },
+    {
+      "ticker": "FLRY3",
+      "entry_price": 21.73,
+      "current_price": 24.08,
+      "return": 0.108145,
+      "return_pct": 10.8145,
+      "weight": 0.164664,
+      "included": true,
+      "dividends": 0.0,
+      "jcp": 0.0,
+      "dividend_source": "b3"
+    },
+    {
+      "ticker": "POMO4",
+      "entry_price": 3.6,
+      "current_price": 3.74,
+      "return": 0.038889,
+      "return_pct": 3.8889,
+      "weight": 0.192617,
+      "included": true,
+      "dividends": 0.0,
+      "jcp": 0.0,
+      "dividend_source": "b3"
+    }
+  ],
+  "previous_top5": [
+    "PETR4",
+    "UGPA3",
+    "USIM5",
+    "FLRY3",
+    "POMO4"
+  ],
+  "attribution": {
+    "per_ticker": [
+      {
+        "ticker": "FLRY3",
+        "sector": "Saúde",
+        "weight": 0.1647,
+        "return": 0.1081,
+        "contribution": 0.01781
+      },
+      {
+        "ticker": "UGPA3",
+        "sector": "Consumo Não Cíclico",
+        "weight": 0.2516,
+        "return": 0.0668,
+        "contribution": 0.01681
+      },
+      {
+        "ticker": "POMO4",
+        "sector": "Bens Industriais",
+        "weight": 0.1926,
+        "return": 0.0389,
+        "contribution": 0.00749
+      },
+      {
+        "ticker": "USIM5",
+        "sector": "Materiais Básicos",
+        "weight": 0.1415,
+        "return": 0.0317,
+        "contribution": 0.00448
+      },
+      {
+        "ticker": "PETR4",
+        "sector": "Petróleo Gás e Biocombustíveis",
+        "weight": 0.2497,
+        "return": 0.0128,
+        "contribution": 0.0032
+      }
+    ],
+    "per_sector": [
+      {
+        "sector": "Saúde",
+        "n_tickers": 1,
+        "weight": 0.1647,
+        "weighted_return": 0.01781,
+        "sector_return": 0.1081,
+        "alpha_vs_ibov": 0.0259
+      },
+      {
+        "sector": "Consumo Não Cíclico",
+        "n_tickers": 1,
+        "weight": 0.2516,
+        "weighted_return": 0.01681,
+        "sector_return": 0.0668,
+        "alpha_vs_ibov": -0.0154
+      },
+      {
+        "sector": "Bens Industriais",
+        "n_tickers": 1,
+        "weight": 0.1926,
+        "weighted_return": 0.00749,
+        "sector_return": 0.0389,
+        "alpha_vs_ibov": -0.0433
+      },
+      {
+        "sector": "Materiais Básicos",
+        "n_tickers": 1,
+        "weight": 0.1415,
+        "weighted_return": 0.00448,
+        "sector_return": 0.0317,
+        "alpha_vs_ibov": -0.0506
+      },
+      {
+        "sector": "Petróleo Gás e Biocombustíveis",
+        "n_tickers": 1,
+        "weight": 0.2497,
+        "weighted_return": 0.0032,
+        "sector_return": 0.0128,
+        "alpha_vs_ibov": -0.0694
+      }
+    ],
+    "total_active_return": -0.03245
+  },
+  "intraday": true,
+  "market_data": {
+    "run_at_brt": "2026-11-30T20:57:37-03:00",
+    "prices_intraday": false,
+    "ibovespa": {
+      "last_bar": "2026-11-30",
+      "intraday": true
+    },
+    "ibov_vs_etf": {
+      "etf": "BOVA11.SA",
+      "tolerance_pp": 1.5,
+      "etf_return": 0.075611,
+      "gap_pp": -0.3652,
+      "consistent": true,
+      "etf_intraday": false
+    },
+    "ibov_basis": "entry_level",
+    "ibov_daily_closes": 0.07195890257609294,
+    "ibov_entry_level": 164796.05,
+    "ibov_current_level": 178348.23
+  },
+  "generated_at": "2026-11-30T23:57:41.583343",
+  "return_basis": "total",
+  "dividend_basis": "bruto: dividendos + JCP antes do IR retido (B3; yfinance como reserva)",
+  "gross_return": 0.049797381132,
+  "transaction_cost": 0.00056,
+  "turnover_one_way": 0.1926,
+  "dividends_missing": [
+    "USIM5"
+  ]
+}
