@@ -1,0 +1,556 @@
+{
+ "index": "IBOV",
+ "kind": "preview",
+ "fetched_on": "2026-12-01",
+ "b3_date": null,
+ "reductor": 14227468.11263581,
+ "theoretical_qty_total": 95464470584.0,
+ "members": [
+  {
+   "ticker": "ABEV3",
+   "name": "AMBEV S/A",
+   "type": "ON",
+   "theoretical_qty": 4043349180.0,
+   "weight_pct": 2.591
+  },
+  {
+   "ticker": "ALOS3",
+   "name": "ALLOS",
+   "type": "ON ED NM",
+   "theoretical_qty": 478996958.0,
+   "weight_pct": 0.544
+  },
+  {
+   "ticker": "ASAI3",
+   "name": "ASSAI",
+   "type": "ON NM",
+   "theoretical_qty": 1328594671.0,
+   "weight_pct": 0.583
+  },
+  {
+   "ticker": "AURE3",
+   "name": "AUREN",
+   "type": "ON NM",
+   "theoretical_qty": 317886569.0,
+   "weight_pct": 0.165
+  },
+  {
+   "ticker": "AXIA3",
+   "name": "AXIA ENERGIA",
+   "type": "ON NM",
+   "theoretical_qty": 2429189482.0,
+   "weight_pct": 4.851
+  },
+  {
+   "ticker": "AZZA3",
+   "name": "AZZAS 2154",
+   "type": "ON NM",
+   "theoretical_qty": 131361368.0,
+   "weight_pct": 0.085
+  },
+  {
+   "ticker": "B3SA3",
+   "name": "B3",
+   "type": "ON NM",
+   "theoretical_qty": 4972065060.0,
+   "weight_pct": 3.376
+  },
+  {
+   "ticker": "BBAS3",
+   "name": "BRASIL",
+   "type": "ON NM",
+   "theoretical_qty": 2842760965.0,
+   "weight_pct": 1.893
+  },
+  {
+   "ticker": "BBDC3",
+   "name": "BRADESCO",
+   "type": "ON N1",
+   "theoretical_qty": 1505799592.0,
+   "weight_pct": 0.861
+  },
+  {
+   "ticker": "BBDC4",
+   "name": "BRADESCO",
+   "type": "PN N1",
+   "theoretical_qty": 5321529153.0,
+   "weight_pct": 3.37
+  },
+  {
+   "ticker": "BBSE3",
+   "name": "BBSEGURIDADE",
+   "type": "ON NM",
+   "theoretical_qty": 616248544.0,
+   "weight_pct": 0.907
+  },
+  {
+   "ticker": "BEEF3",
+   "name": "MINERVA",
+   "type": "ON NM",
+   "theoretical_qty": 409469662.0,
+   "weight_pct": 0.063
+  },
+  {
+   "ticker": "BPAC11",
+   "name": "BTGP BANCO",
+   "type": "UNT N2",
+   "theoretical_qty": 1210343910.0,
+   "weight_pct": 2.875
+  },
+  {
+   "ticker": "BRAP4",
+   "name": "BRADESPAR",
+   "type": "PN N1",
+   "theoretical_qty": 250886751.0,
+   "weight_pct": 0.166
+  },
+  {
+   "ticker": "BRAV3",
+   "name": "BRAVA",
+   "type": "ON NM",
+   "theoretical_qty": 277531689.0,
+   "weight_pct": 0.147
+  },
+  {
+   "ticker": "CEAB3",
+   "name": "CEA MODAS",
+   "type": "ON NM",
+   "theoretical_qty": 197387419.0,
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "CMIG4",
+   "name": "CEMIG",
+   "type": "PN N1",
+   "theoretical_qty": 1823593065.0,
+   "weight_pct": 0.814
+  },
+  {
+   "ticker": "CMIN3",
+   "name": "CSNMINERACAO",
+   "type": "ON N2",
+   "theoretical_qty": 1582002336.0,
+   "weight_pct": 0.325
+  },
+  {
+   "ticker": "COGN3",
+   "name": "COGNA ON",
+   "type": "ON NM",
+   "theoretical_qty": 1919653498.0,
+   "weight_pct": 0.148
+  },
+  {
+   "ticker": "CPFE3",
+   "name": "CPFL ENERGIA",
+   "type": "ON NM",
+   "theoretical_qty": 187732538.0,
+   "weight_pct": 0.335
+  },
+  {
+   "ticker": "CPLE3",
+   "name": "COPEL",
+   "type": "ON NM",
+   "theoretical_qty": 2969660590.0,
+   "weight_pct": 1.898
+  },
+  {
+   "ticker": "CSAN3",
+   "name": "COSAN",
+   "type": "ON NM",
+   "theoretical_qty": 2278224258.0,
+   "weight_pct": 0.346
+  },
+  {
+   "ticker": "CSMG3",
+   "name": "COPASA",
+   "type": "ON NM",
+   "theoretical_qty": 379172627.0,
+   "weight_pct": 0.94
+  },
+  {
+   "ticker": "CSNA3",
+   "name": "SID NACIONAL",
+   "type": "ON ATZ",
+   "theoretical_qty": 727421210.0,
+   "weight_pct": 0.112
+  },
+  {
+   "ticker": "CURY3",
+   "name": "CURY S/A",
+   "type": "ON NM",
+   "theoretical_qty": 161295458.0,
+   "weight_pct": 0.188
+  },
+  {
+   "ticker": "CXSE3",
+   "name": "CAIXA SEGURI",
+   "type": "ON NM",
+   "theoretical_qty": 600000000.0,
+   "weight_pct": 0.485
+  },
+  {
+   "ticker": "CYRE3",
+   "name": "CYRELA REALT",
+   "type": "ON NM",
+   "theoretical_qty": 246439995.0,
+   "weight_pct": 0.217
+  },
+  {
+   "ticker": "DIRR3",
+   "name": "DIRECIONAL",
+   "type": "ON NM",
+   "theoretical_qty": 325168988.0,
+   "weight_pct": 0.133
+  },
+  {
+   "ticker": "EGIE3",
+   "name": "ENGIE BRASIL",
+   "type": "ON NM",
+   "theoretical_qty": 443076690.0,
+   "weight_pct": 0.462
+  },
+  {
+   "ticker": "EMBJ3",
+   "name": "EMBRAER",
+   "type": "ON NM",
+   "theoretical_qty": 711833141.0,
+   "weight_pct": 2.859
+  },
+  {
+   "ticker": "ENEV3",
+   "name": "ENEVA",
+   "type": "ON NM",
+   "theoretical_qty": 1916896275.0,
+   "weight_pct": 2.219
+  },
+  {
+   "ticker": "ENGI11",
+   "name": "ENERGISA",
+   "type": "UNT N2",
+   "theoretical_qty": 358085210.0,
+   "weight_pct": 0.778
+  },
+  {
+   "ticker": "EQTL3",
+   "name": "EQUATORIAL",
+   "type": "ON NM",
+   "theoretical_qty": 1246008097.0,
+   "weight_pct": 1.889
+  },
+  {
+   "ticker": "FLRY3",
+   "name": "FLEURY",
+   "type": "ON NM",
+   "theoretical_qty": 446943643.0,
+   "weight_pct": 0.428
+  },
+  {
+   "ticker": "GGBR4",
+   "name": "GERDAU",
+   "type": "PN N1",
+   "theoretical_qty": 1244119495.0,
+   "weight_pct": 1.269
+  },
+  {
+   "ticker": "GOAU4",
+   "name": "GERDAU MET",
+   "type": "PN N1",
+   "theoretical_qty": 829154443.0,
+   "weight_pct": 0.38
+  },
+  {
+   "ticker": "HAPV3",
+   "name": "HAPVIDA",
+   "type": "ON NM",
+   "theoretical_qty": 272225596.0,
+   "weight_pct": 0.077
+  },
+  {
+   "ticker": "HYPE3",
+   "name": "HYPERA",
+   "type": "ON NM",
+   "theoretical_qty": 296007718.0,
+   "weight_pct": 0.285
+  },
+  {
+   "ticker": "IGTI11",
+   "name": "IGUATEMI S.A",
+   "type": "UNT N1",
+   "theoretical_qty": 213373854.0,
+   "weight_pct": 0.209
+  },
+  {
+   "ticker": "ISAE4",
+   "name": "ISA ENERGIA",
+   "type": "PN EJ N1",
+   "theoretical_qty": 460013216.0,
+   "weight_pct": 0.485
+  },
+  {
+   "ticker": "ITSA4",
+   "name": "ITAUSA",
+   "type": "PN N1",
+   "theoretical_qty": 5980171123.0,
+   "weight_pct": 3.321
+  },
+  {
+   "ticker": "ITUB3",
+   "name": "ITAUUNIBANCO",
+   "type": "ON N1",
+   "theoretical_qty": 456130473.0,
+   "weight_pct": 0.837
+  },
+  {
+   "ticker": "ITUB4",
+   "name": "ITAUUNIBANCO",
+   "type": "PN N1",
+   "theoretical_qty": 5296980942.0,
+   "weight_pct": 8.92
+  },
+  {
+   "ticker": "KLBN11",
+   "name": "KLABIN S/A",
+   "type": "UNT N2",
+   "theoretical_qty": 892322008.0,
+   "weight_pct": 0.591
+  },
+  {
+   "ticker": "LREN3",
+   "name": "LOJAS RENNER",
+   "type": "ON NM",
+   "theoretical_qty": 945085778.0,
+   "weight_pct": 0.387
+  },
+  {
+   "ticker": "MBRF3",
+   "name": "MARFRIG",
+   "type": "ON NM",
+   "theoretical_qty": 723883084.0,
+   "weight_pct": 0.523
+  },
+  {
+   "ticker": "MGLU3",
+   "name": "MAGAZ LUIZA",
+   "type": "ON ATZ NM",
+   "theoretical_qty": 389237948.0,
+   "weight_pct": 0.162
+  },
+  {
+   "ticker": "MOTV3",
+   "name": "MOTIVA SA",
+   "type": "ON NM",
+   "theoretical_qty": 1002045228.0,
+   "weight_pct": 0.703
+  },
+  {
+   "ticker": "MOVI3",
+   "name": "MOVIDA",
+   "type": "ON NM",
+   "theoretical_qty": 184578694.0,
+   "weight_pct": 0.055
+  },
+  {
+   "ticker": "MRVE3",
+   "name": "MRV",
+   "type": "ON NM",
+   "theoretical_qty": 374538058.0,
+   "weight_pct": 0.087
+  },
+  {
+   "ticker": "MULT3",
+   "name": "MULTIPLAN",
+   "type": "ON N2",
+   "theoretical_qty": 322143505.0,
+   "weight_pct": 0.382
+  },
+  {
+   "ticker": "NATU3",
+   "name": "NATURA",
+   "type": "ON NM",
+   "theoretical_qty": 837026185.0,
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "PETR3",
+   "name": "PETROBRAS",
+   "type": "ON N2",
+   "theoretical_qty": 2540260322.0,
+   "weight_pct": 4.76
+  },
+  {
+   "ticker": "PETR4",
+   "name": "PETROBRAS",
+   "type": "PN N2",
+   "theoretical_qty": 4410957710.0,
+   "weight_pct": 7.325
+  },
+  {
+   "ticker": "POMO4",
+   "name": "MARCOPOLO",
+   "type": "PN N2",
+   "theoretical_qty": 705071622.0,
+   "weight_pct": 0.105
+  },
+  {
+   "ticker": "PRIO3",
+   "name": "PRIO",
+   "type": "ON NM",
+   "theoretical_qty": 744774856.0,
+   "weight_pct": 1.818
+  },
+  {
+   "ticker": "PSSA3",
+   "name": "PORTO SEGURO",
+   "type": "ON NM",
+   "theoretical_qty": 178825403.0,
+   "weight_pct": 0.308
+  },
+  {
+   "ticker": "RADL3",
+   "name": "RAIADROGASIL",
+   "type": "ON NM",
+   "theoretical_qty": 1314212102.0,
+   "weight_pct": 0.879
+  },
+  {
+   "ticker": "RAIL3",
+   "name": "RUMO S.A.",
+   "type": "ON NM",
+   "theoretical_qty": 1406822230.0,
+   "weight_pct": 0.987
+  },
+  {
+   "ticker": "RDOR3",
+   "name": "REDE D OR",
+   "type": "ON NM",
+   "theoretical_qty": 1021201170.0,
+   "weight_pct": 1.593
+  },
+  {
+   "ticker": "RENT3",
+   "name": "LOCALIZA",
+   "type": "ON NM",
+   "theoretical_qty": 976491144.0,
+   "weight_pct": 1.333
+  },
+  {
+   "ticker": "SANB11",
+   "name": "SANTANDER BR",
+   "type": "UNT",
+   "theoretical_qty": 356245448.0,
+   "weight_pct": 0.388
+  },
+  {
+   "ticker": "SBSP3",
+   "name": "SABESP",
+   "type": "ON NM",
+   "theoretical_qty": 3534409282.0,
+   "weight_pct": 4.172
+  },
+  {
+   "ticker": "SMFT3",
+   "name": "SMART FIT",
+   "type": "ON NM",
+   "theoretical_qty": 555416717.0,
+   "weight_pct": 0.461
+  },
+  {
+   "ticker": "SUZB3",
+   "name": "SUZANO S.A.",
+   "type": "ON NM",
+   "theoretical_qty": 606966821.0,
+   "weight_pct": 1.243
+  },
+  {
+   "ticker": "TAEE11",
+   "name": "TAESA",
+   "type": "UNT N2",
+   "theoretical_qty": 218568234.0,
+   "weight_pct": 0.356
+  },
+  {
+   "ticker": "TEND3",
+   "name": "TENDA",
+   "type": "ON NM",
+   "theoretical_qty": 120880704.0,
+   "weight_pct": 0.089
+  },
+  {
+   "ticker": "TIMS3",
+   "name": "TIM",
+   "type": "ON NM",
+   "theoretical_qty": 776308601.0,
+   "weight_pct": 0.672
+  },
+  {
+   "ticker": "TOTS3",
+   "name": "TOTVS",
+   "type": "ON NM",
+   "theoretical_qty": 508537546.0,
+   "weight_pct": 0.75
+  },
+  {
+   "ticker": "UGPA3",
+   "name": "ULTRAPAR",
+   "type": "ON ED NM",
+   "theoretical_qty": 1067930953.0,
+   "weight_pct": 1.367
+  },
+  {
+   "ticker": "USIM5",
+   "name": "USIMINAS",
+   "type": "PNA N1",
+   "theoretical_qty": 518248757.0,
+   "weight_pct": 0.101
+  },
+  {
+   "ticker": "VALE3",
+   "name": "VALE",
+   "type": "ON NM",
+   "theoretical_qty": 4262140818.0,
+   "weight_pct": 9.606
+  },
+  {
+   "ticker": "VAMO3",
+   "name": "VAMOS",
+   "type": "ON NM",
+   "theoretical_qty": 527021942.0,
+   "weight_pct": 0.069
+  },
+  {
+   "ticker": "VBBR3",
+   "name": "VIBRA",
+   "type": "ON NM",
+   "theoretical_qty": 1198563531.0,
+   "weight_pct": 1.614
+  },
+  {
+   "ticker": "VIVA3",
+   "name": "VIVARA S.A.",
+   "type": "ON NM",
+   "theoretical_qty": 123511677.0,
+   "weight_pct": 0.087
+  },
+  {
+   "ticker": "VIVT3",
+   "name": "TELEF BRASIL",
+   "type": "ON",
+   "theoretical_qty": 707098992.0,
+   "weight_pct": 0.975
+  },
+  {
+   "ticker": "WEGE3",
+   "name": "WEG",
+   "type": "ON NM",
+   "theoretical_qty": 1460506056.0,
+   "weight_pct": 2.87
+  },
+  {
+   "ticker": "YDUQ3",
+   "name": "YDUQS PART",
+   "type": "ON NM",
+   "theoretical_qty": 247852006.0,
+   "weight_pct": 0.116
+  }
+ ]
+}
