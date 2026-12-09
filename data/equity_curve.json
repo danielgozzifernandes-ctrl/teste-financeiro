@@ -1552,8 +1552,20 @@
   },
   {
    "date": "2026-12-07",
-   "port_ret": null,
+   "port_ret": -0.002909,
    "ibov_ret": -0.008327,
+   "cdi_ret": 0.000508,
+   "blended_ret": -0.003066,
+   "rec_date": "2026-12-07",
+   "nav": 105.608762,
+   "ibov_nav": 98.466557,
+   "cdi_nav": 106.548236,
+   "blended_nav": 107.532314
+  },
+  {
+   "date": "2026-12-08",
+   "port_ret": null,
+   "ibov_ret": -0.006757,
    "cdi_ret": 0.000508,
    "blended_ret": null,
    "rec_date": "2026-12-07",
@@ -1564,13 +1576,13 @@
     "USIM5",
     "FLRY3"
    ],
-   "nav": 105.916874,
-   "ibov_nav": 98.466557,
-   "cdi_nav": 106.548236,
-   "blended_nav": 107.863022
+   "nav": 105.608762,
+   "ibov_nav": 97.801218,
+   "cdi_nav": 106.602363,
+   "blended_nav": 107.532314
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "port_ret": null,
    "ibov_ret": null,
    "cdi_ret": null,
@@ -1578,14 +1590,14 @@
    "provisional": true,
    "market_data": {
     "ibovespa": {
-     "last_bar": "2026-12-07",
+     "last_bar": "2026-12-08",
      "intraday": false
     }
    },
-   "nav": 105.916874,
-   "ibov_nav": 98.466557,
-   "cdi_nav": 106.548236,
-   "blended_nav": 107.863022
+   "nav": 105.608762,
+   "ibov_nav": 97.801218,
+   "cdi_nav": 106.602363,
+   "blended_nav": 107.532314
   }
  ]
 }
