@@ -1564,25 +1564,34 @@
   },
   {
    "date": "2026-12-08",
-   "port_ret": null,
+   "port_ret": -0.005281,
    "ibov_ret": -0.006757,
    "cdi_ret": 0.000508,
-   "blended_ret": null,
+   "blended_ret": -0.000405,
    "rec_date": "2026-12-07",
-   "missing": [
-    "PETR4",
-    "UGPA3",
-    "POMO4",
-    "USIM5",
-    "FLRY3"
-   ],
-   "nav": 105.608762,
+   "nav": 105.051042,
    "ibov_nav": 97.801218,
    "cdi_nav": 106.602363,
-   "blended_nav": 107.532314
+   "blended_nav": 107.488763
   },
   {
    "date": "2026-12-09",
+   "port_ret": -0.001647,
+   "ibov_ret": 0.002301,
+   "cdi_ret": 0.000508,
+   "blended_ret": -0.000506,
+   "rec_date": "2026-12-07",
+   "missing_sleeves": [
+    "global_usd",
+    "inflation"
+   ],
+   "nav": 104.878023,
+   "ibov_nav": 98.026259,
+   "cdi_nav": 106.656517,
+   "blended_nav": 107.434374
+  },
+  {
+   "date": "2026-12-10",
    "port_ret": null,
    "ibov_ret": null,
    "cdi_ret": null,
@@ -1590,14 +1599,14 @@
    "provisional": true,
    "market_data": {
     "ibovespa": {
-     "last_bar": "2026-12-08",
+     "last_bar": "2026-12-09",
      "intraday": false
     }
    },
-   "nav": 105.608762,
-   "ibov_nav": 97.801218,
-   "cdi_nav": 106.602363,
-   "blended_nav": 107.532314
+   "nav": 104.878023,
+   "ibov_nav": 98.026259,
+   "cdi_nav": 106.656517,
+   "blended_nav": 107.434374
   }
  ]
 }
