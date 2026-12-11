@@ -1579,19 +1579,27 @@
    "port_ret": -0.001647,
    "ibov_ret": 0.002301,
    "cdi_ret": 0.000508,
-   "blended_ret": -0.000506,
+   "blended_ret": -0.000936,
    "rec_date": "2026-12-07",
-   "missing_sleeves": [
-    "global_usd",
-    "inflation"
-   ],
    "nav": 104.878023,
    "ibov_nav": 98.026259,
    "cdi_nav": 106.656517,
-   "blended_nav": 107.434374
+   "blended_nav": 107.388154
   },
   {
    "date": "2026-12-10",
+   "port_ret": -0.009964,
+   "ibov_ret": -0.015145,
+   "cdi_ret": 0.000508,
+   "blended_ret": -0.005557,
+   "rec_date": "2026-12-07",
+   "nav": 103.833018,
+   "ibov_nav": 96.541651,
+   "cdi_nav": 106.710699,
+   "blended_nav": 106.791398
+  },
+  {
+   "date": "2026-12-11",
    "port_ret": null,
    "ibov_ret": null,
    "cdi_ret": null,
@@ -1599,14 +1607,14 @@
    "provisional": true,
    "market_data": {
     "ibovespa": {
-     "last_bar": "2026-12-09",
+     "last_bar": "2026-12-10",
      "intraday": false
     }
    },
-   "nav": 104.878023,
-   "ibov_nav": 98.026259,
-   "cdi_nav": 106.656517,
-   "blended_nav": 107.434374
+   "nav": 103.833018,
+   "ibov_nav": 96.541651,
+   "cdi_nav": 106.710699,
+   "blended_nav": 106.791398
   }
  ]
 }
