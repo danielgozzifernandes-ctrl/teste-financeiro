@@ -1639,6 +1639,24 @@
    "ibov_nav": 95.36609,
    "cdi_nav": 106.819145,
    "blended_nav": 106.029205
+  },
+  {
+   "date": "2026-12-16",
+   "port_ret": null,
+   "ibov_ret": null,
+   "cdi_ret": null,
+   "blended_ret": null,
+   "provisional": true,
+   "market_data": {
+    "ibovespa": {
+     "last_bar": "2026-12-14",
+     "intraday": false
+    }
+   },
+   "nav": 102.138349,
+   "ibov_nav": 95.36609,
+   "cdi_nav": 106.819145,
+   "blended_nav": 106.029205
   }
  ]
 }
