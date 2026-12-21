@@ -1,34 +1,34 @@
 {
-  "analysis_date": "2026-12-08T00:21:08.055496",
-  "n_recommendations": 30,
+  "analysis_date": "2026-12-21T20:06:12.343718",
+  "n_recommendations": 31,
   "per_window": {
     "1w": {
-      "n_periods": 28,
-      "n_eff": 28.0,
-      "mean_return": 0.0062,
-      "median_return": 0.0065,
-      "mean_alpha_ibov": 0.0035,
-      "t_nw_alpha": 0.884,
-      "p_value": 0.3845,
-      "hit_rate": 0.643,
-      "mean_excess_cdi": 0.0036,
-      "sharpe_excess_cdi": 0.738,
-      "sharpe_annualized": 0.738,
-      "max_drawdown": -0.1225,
-      "cumulative_return": 0.1693,
-      "n_nonoverlap": 28,
+      "n_periods": 30,
+      "n_eff": 30.0,
+      "mean_return": 0.0029,
+      "median_return": 0.0048,
+      "mean_alpha_ibov": 0.0028,
+      "t_nw_alpha": 0.751,
+      "p_value": 0.4588,
+      "hit_rate": 0.6,
+      "mean_excess_cdi": 0.0003,
+      "sharpe_excess_cdi": 0.07,
+      "sharpe_annualized": 0.07,
+      "max_drawdown": -0.1575,
+      "cumulative_return": 0.0722,
+      "n_nonoverlap": 30,
       "significant": false
     },
     "4w": {
-      "n_periods": 25,
-      "n_eff": 6.2,
-      "mean_return": 0.0058,
+      "n_periods": 27,
+      "n_eff": 6.8,
+      "mean_return": 0.0055,
       "median_return": 0.0153,
-      "mean_alpha_ibov": 0.0068,
-      "t_nw_alpha": 0.732,
-      "p_value": 0.4957,
-      "hit_rate": 0.56,
-      "mean_excess_cdi": -0.0046,
+      "mean_alpha_ibov": 0.0085,
+      "t_nw_alpha": 0.975,
+      "p_value": 0.3689,
+      "hit_rate": 0.593,
+      "mean_excess_cdi": -0.0049,
       "sharpe_excess_cdi": -0.3,
       "sharpe_annualized": -0.3,
       "max_drawdown": -0.1228,
@@ -37,15 +37,15 @@
       "significant": false
     },
     "12w": {
-      "n_periods": 17,
-      "n_eff": 1.4,
-      "mean_return": 0.0724,
-      "median_return": 0.0634,
-      "mean_alpha_ibov": 0.0326,
+      "n_periods": 19,
+      "n_eff": 1.6,
+      "mean_return": 0.0538,
+      "median_return": 0.0277,
+      "mean_alpha_ibov": 0.0299,
       "t_nw_alpha": null,
       "p_value": null,
-      "hit_rate": 0.588,
-      "mean_excess_cdi": 0.0408,
+      "hit_rate": 0.579,
+      "mean_excess_cdi": 0.0223,
       "sharpe_excess_cdi": null,
       "sharpe_annualized": null,
       "max_drawdown": 0.0,
@@ -114,7 +114,7 @@
       "ibov_ret": -0.000264,
       "cdi_ret": 0.002647,
       "alpha": 0.007686,
-      "excess_cdi": 0.004776,
+      "excess_cdi": 0.004775,
       "missing": [
         "NEOE3",
         "ODPV3"
@@ -173,7 +173,7 @@
       "port_ret": 0.007187,
       "ibov_ret": -0.013475,
       "cdi_ret": 0.002629,
-      "alpha": 0.020661,
+      "alpha": 0.020662,
       "excess_cdi": 0.004558,
       "missing": []
     },
@@ -401,8 +401,32 @@
       "port_ret": 0.046608,
       "ibov_ret": 0.064239,
       "cdi_ret": 0.002542,
-      "alpha": -0.017631,
+      "alpha": -0.017632,
       "excess_cdi": 0.044066,
+      "missing": []
+    },
+    {
+      "rec_date": "2026-11-30",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-08",
+      "window": "1w",
+      "port_ret": -0.044611,
+      "ibov_ret": -0.039541,
+      "cdi_ret": 0.002542,
+      "alpha": -0.00507,
+      "excess_cdi": -0.047153,
+      "missing": []
+    },
+    {
+      "rec_date": "2026-12-07",
+      "entry_date": "2026-12-08",
+      "exit_date": "2026-12-15",
+      "window": "1w",
+      "port_ret": -0.040239,
+      "ibov_ret": -0.031361,
+      "cdi_ret": 0.002542,
+      "alpha": -0.008878,
+      "excess_cdi": -0.042781,
       "missing": []
     },
     {
@@ -720,6 +744,30 @@
       "missing": []
     },
     {
+      "rec_date": "2026-11-09",
+      "entry_date": "2026-11-10",
+      "exit_date": "2026-12-09",
+      "window": "4w",
+      "port_ret": 0.025674,
+      "ibov_ret": -0.018823,
+      "cdi_ret": 0.010207,
+      "alpha": 0.044496,
+      "excess_cdi": 0.015467,
+      "missing": []
+    },
+    {
+      "rec_date": "2026-11-16",
+      "entry_date": "2026-11-17",
+      "exit_date": "2026-12-16",
+      "window": "4w",
+      "port_ret": -0.022116,
+      "ibov_ret": -0.036551,
+      "cdi_ret": 0.010207,
+      "alpha": 0.014436,
+      "excess_cdi": -0.032322,
+      "missing": []
+    },
+    {
       "rec_date": "2026-05-09",
       "entry_date": "2026-05-11",
       "exit_date": "2026-08-04",
@@ -792,7 +840,7 @@
       "port_ret": 0.193819,
       "ibov_ret": 0.094694,
       "cdi_ret": 0.031761,
-      "alpha": 0.099125,
+      "alpha": 0.099126,
       "excess_cdi": 0.162059,
       "missing": [
         "ODPV3",
@@ -936,19 +984,43 @@
       "alpha": -0.0114,
       "excess_cdi": -0.133556,
       "missing": []
+    },
+    {
+      "rec_date": "2026-09-14",
+      "entry_date": "2026-09-14",
+      "exit_date": "2026-12-10",
+      "window": "12w",
+      "port_ret": -0.113951,
+      "ibov_ret": -0.107466,
+      "cdi_ret": 0.030952,
+      "alpha": -0.006485,
+      "excess_cdi": -0.144903,
+      "missing": []
+    },
+    {
+      "rec_date": "2026-09-21",
+      "entry_date": "2026-09-21",
+      "exit_date": "2026-12-17",
+      "window": "12w",
+      "port_ret": -0.094298,
+      "ibov_ret": -0.115597,
+      "cdi_ret": 0.030934,
+      "alpha": 0.0213,
+      "excess_cdi": -0.125232,
+      "missing": []
     }
   ],
   "decay_alpha": {
-    "1w": 0.0035,
-    "4w": 0.0068,
-    "12w": 0.0326
+    "1w": 0.0028,
+    "4w": 0.0085,
+    "12w": 0.0299
   },
   "data_sufficiency": {
     "min_periods_required": 6,
-    "max_periods_available": 28,
+    "max_periods_available": 30,
     "test": "t de Newey-West do alpha vs IBOV, só com n_eff >= mínimo",
     "is_significant": false,
-    "warning": "Nenhum horizonte com alpha significativo (máx. 28 janelas independentes; mínimo 6). Números abaixo são ruído."
+    "warning": "Nenhum horizonte com alpha significativo (máx. 30 janelas independentes; mínimo 6). Números abaixo são ruído."
   },
   "interpretation": {
     "sharpe_excess_cdi": "Sharpe anualizado do excesso sobre o CDI, janelas não sobrepostas",
