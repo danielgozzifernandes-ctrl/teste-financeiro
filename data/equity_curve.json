@@ -1614,84 +1614,115 @@
    "date": "2026-12-14",
    "port_ret": -0.007704,
    "ibov_ret": -0.009832,
-   "cdi_ret": 0.000508,
-   "blended_ret": -0.003575,
+   "cdi_ret": null,
+   "blended_ret": -0.003727,
    "rec_date": "2026-12-07",
+   "missing_sleeves": [
+    "cdi"
+   ],
    "nav": 102.138349,
    "ibov_nav": 95.36609,
    "cdi_nav": 106.819145,
-   "blended_nav": 106.029205
+   "blended_nav": 106.01303
   },
   {
    "date": "2026-12-15",
    "port_ret": -0.012283,
    "ibov_ret": -0.006628,
-   "cdi_ret": 0.000508,
-   "blended_ret": -0.006744,
+   "cdi_ret": null,
+   "blended_ret": -0.006896,
    "rec_date": "2026-12-07",
+   "missing_sleeves": [
+    "cdi"
+   ],
    "nav": 100.883784,
    "ibov_nav": 94.734004,
    "cdi_nav": 106.873409,
-   "blended_nav": 105.314144
+   "blended_nav": 105.281964
   },
   {
    "date": "2026-12-16",
    "port_ret": 0.01918,
    "ibov_ret": 0.007041,
-   "cdi_ret": 0.000508,
-   "blended_ret": 0.009324,
+   "cdi_ret": null,
+   "blended_ret": 0.009171,
    "rec_date": "2026-12-07",
+   "missing_sleeves": [
+    "cdi"
+   ],
    "nav": 102.818735,
    "ibov_nav": 95.401026,
    "cdi_nav": 106.927701,
-   "blended_nav": 106.296093
+   "blended_nav": 106.247505
   },
   {
    "date": "2026-12-17",
    "port_ret": 0.014412,
    "ibov_ret": 0.008655,
-   "cdi_ret": 0.000508,
-   "blended_ret": 0.008757,
+   "cdi_ret": null,
+   "blended_ret": 0.008605,
    "rec_date": "2026-12-07",
+   "missing_sleeves": [
+    "cdi"
+   ],
    "nav": 104.300559,
    "ibov_nav": 96.226722,
    "cdi_nav": 106.98202,
-   "blended_nav": 107.226928
+   "blended_nav": 107.161765
   },
   {
    "date": "2026-12-18",
    "port_ret": -0.003171,
    "ibov_ret": 0.000212,
-   "cdi_ret": 0.000508,
-   "blended_ret": -0.001116,
+   "cdi_ret": null,
+   "blended_ret": -0.001268,
    "rec_date": "2026-12-07",
    "missing_sleeves": [
+    "cdi",
     "global_usd",
     "inflation"
    ],
    "nav": 103.969822,
    "ibov_nav": 96.247122,
    "cdi_nav": 107.036367,
-   "blended_nav": 107.107263
+   "blended_nav": 107.025884
   },
   {
    "date": "2026-12-21",
    "port_ret": 0.013569,
    "ibov_ret": 0.014098,
-   "cdi_ret": 0.000508,
-   "blended_ret": 0.00558,
+   "cdi_ret": null,
+   "blended_ret": 0.005427,
    "rec_date": "2026-12-21",
    "missing_sleeves": [
+    "cdi",
     "global_usd",
     "inflation"
    ],
    "nav": 105.380589,
    "ibov_nav": 97.604014,
    "cdi_nav": 107.090741,
-   "blended_nav": 107.704922
+   "blended_nav": 107.606713
   },
   {
    "date": "2026-12-22",
+   "port_ret": -0.000541,
+   "ibov_ret": -0.008621,
+   "cdi_ret": null,
+   "blended_ret": -0.000216,
+   "rec_date": "2026-12-21",
+   "missing_sleeves": [
+    "cdi",
+    "global_usd",
+    "inflation"
+   ],
+   "nav": 105.323578,
+   "ibov_nav": 96.76257,
+   "cdi_nav": 107.145143,
+   "blended_nav": 107.58347
+  },
+  {
+   "date": "2026-12-23",
    "port_ret": null,
    "ibov_ret": null,
    "cdi_ret": null,
@@ -1699,14 +1730,14 @@
    "provisional": true,
    "market_data": {
     "ibovespa": {
-     "last_bar": "2026-12-22",
+     "last_bar": "2026-12-23",
      "intraday": true
     }
    },
-   "nav": 105.380589,
-   "ibov_nav": 97.604014,
-   "cdi_nav": 107.090741,
-   "blended_nav": 107.704922
+   "nav": 105.323578,
+   "ibov_nav": 96.76257,
+   "cdi_nav": 107.145143,
+   "blended_nav": 107.58347
   }
  ]
 }
