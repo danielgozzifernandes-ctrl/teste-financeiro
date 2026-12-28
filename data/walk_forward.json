@@ -1,6 +1,6 @@
 {
-  "analysis_date": "2026-12-21T20:06:12.343718",
-  "n_recommendations": 31,
+  "analysis_date": "2026-12-28T21:22:26.118691",
+  "n_recommendations": 32,
   "per_window": {
     "1w": {
       "n_periods": 30,
@@ -20,14 +20,14 @@
       "significant": false
     },
     "4w": {
-      "n_periods": 27,
-      "n_eff": 6.8,
+      "n_periods": 28,
+      "n_eff": 7.0,
       "mean_return": 0.0055,
-      "median_return": 0.0153,
-      "mean_alpha_ibov": 0.0085,
-      "t_nw_alpha": 0.975,
-      "p_value": 0.3689,
-      "hit_rate": 0.593,
+      "median_return": 0.0133,
+      "mean_alpha_ibov": 0.008,
+      "t_nw_alpha": 0.959,
+      "p_value": 0.3746,
+      "hit_rate": 0.571,
       "mean_excess_cdi": -0.0049,
       "sharpe_excess_cdi": -0.3,
       "sharpe_annualized": -0.3,
@@ -114,7 +114,7 @@
       "ibov_ret": -0.000264,
       "cdi_ret": 0.002647,
       "alpha": 0.007686,
-      "excess_cdi": 0.004775,
+      "excess_cdi": 0.004776,
       "missing": [
         "NEOE3",
         "ODPV3"
@@ -245,7 +245,7 @@
       "port_ret": 0.031436,
       "ibov_ret": 0.032064,
       "cdi_ret": 0.002586,
-      "alpha": -0.000628,
+      "alpha": -0.000627,
       "excess_cdi": 0.028851,
       "missing": []
     },
@@ -401,7 +401,7 @@
       "port_ret": 0.046608,
       "ibov_ret": 0.064239,
       "cdi_ret": 0.002542,
-      "alpha": -0.017632,
+      "alpha": -0.017631,
       "excess_cdi": 0.044066,
       "missing": []
     },
@@ -763,8 +763,20 @@
       "port_ret": -0.022116,
       "ibov_ret": -0.036551,
       "cdi_ret": 0.010207,
-      "alpha": 0.014436,
+      "alpha": 0.014435,
       "excess_cdi": -0.032322,
+      "missing": []
+    },
+    {
+      "rec_date": "2026-11-23",
+      "entry_date": "2026-11-24",
+      "exit_date": "2026-12-22",
+      "window": "4w",
+      "port_ret": 0.007308,
+      "ibov_ret": 0.011305,
+      "cdi_ret": 0.010207,
+      "alpha": -0.003997,
+      "excess_cdi": -0.002899,
       "missing": []
     },
     {
@@ -840,7 +852,7 @@
       "port_ret": 0.193819,
       "ibov_ret": 0.094694,
       "cdi_ret": 0.031761,
-      "alpha": 0.099126,
+      "alpha": 0.099125,
       "excess_cdi": 0.162059,
       "missing": [
         "ODPV3",
@@ -1012,7 +1024,7 @@
   ],
   "decay_alpha": {
     "1w": 0.0028,
-    "4w": 0.0085,
+    "4w": 0.008,
     "12w": 0.0299
   },
   "data_sufficiency": {
