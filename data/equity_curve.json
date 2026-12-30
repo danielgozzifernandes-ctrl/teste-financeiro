@@ -1728,22 +1728,15 @@
   },
   {
    "date": "2026-12-28",
-   "port_ret": null,
+   "port_ret": -0.001003,
    "ibov_ret": 6e-05,
    "cdi_ret": 0.000508,
-   "blended_ret": null,
+   "blended_ret": 0.001225,
    "rec_date": "2026-12-28",
-   "missing": [
-    "PETR4",
-    "UGPA3",
-    "WEGE3",
-    "USIM5",
-    "POMO4"
-   ],
-   "nav": 105.420054,
+   "nav": 105.314318,
    "ibov_nav": 97.375984,
    "cdi_nav": 107.25403,
-   "blended_nav": 107.821406
+   "blended_nav": 107.953487
   },
   {
    "date": "2026-12-29",
@@ -1758,10 +1751,10 @@
      "intraday": false
     }
    },
-   "nav": 105.420054,
+   "nav": 105.314318,
    "ibov_nav": 97.375984,
    "cdi_nav": 107.25403,
-   "blended_nav": 107.821406
+   "blended_nav": 107.953487
   }
  ]
 }
